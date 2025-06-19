@@ -1,18 +1,54 @@
-## Organizing Content
-- Use a clear naming convention for pages
-- Create a table of contents on your Home page
-- Use consistent formatting across all pages
-- Include navigation links between related pages
+# Authentication System Documentation
 
-## Wiki Sidebar
-Create a custom sidebar by making a page called `_Sidebar`. This appears on every wiki page and is perfect for navigation menus.
+Welcome to the comprehensive documentation for our real-time authentication system. This wiki covers all aspects of user authentication including login, signup, and real-time features.
 
-## Best Practices
-- Keep the Home page concise with clear navigation
-- Use descriptive page titles
-- Include examples and code snippets
-- Update documentation when code changes
-- Use images and diagrams when helpful (upload via the editor)
-- Preview your changes before saving
+## 📋 Table of Contents
 
-The wiki is version-controlled like your code, so you can track changes and collaborate with others on documentation. It's particularly useful for projects that need extensive documentation beyond what fits comfortably in a README file.
+### Core Authentication
+- [[Login]] - User login functionality and real-time features
+- [[Signup]] - User registration process and validation
+- [[Password Reset]] - Password recovery system
+- [[Account Verification]] - Email and phone verification
+
+### Real-time Features
+- [[Real-time Notifications]] - Live notification system
+- [[Session Management]] - Active session tracking
+- [[User Presence]] - Online/offline status indicators
+- [[Live Validation]] - Real-time form validation
+
+### Technical Implementation
+- [[API Endpoints]] - Authentication API reference
+- [[WebSocket Events]] - Real-time event documentation
+- [[Security Measures]] - Security implementation details
+- [[Database Schema]] - User data structure
+
+### Integration Guides
+- [[Frontend Integration]] - Client-side implementation
+- [[Backend Setup]] - Server configuration
+- [[Third-party Auth]] - OAuth and social login
+- [[Mobile Integration]] - Mobile app authentication
+
+## 🚀 Quick Start
+
+1. **New to the system?** Start with [[Signup]] to understand user registration
+2. **Implementing login?** Check out [[Login]] for authentication flow
+3. **Adding real-time features?** Visit [[Real-time Notifications]] and [[WebSocket Events]]
+4. **Need API details?** Reference [[API Endpoints]] for technical specifications
+
+## 🔧 System Requirements
+
+- **Backend**: Node.js 16+, Express.js, Socket.IO
+- **Database**: MongoDB/PostgreSQL with Redis for sessions
+- **Frontend**: React/Vue.js with WebSocket support
+- **Security**: JWT tokens, bcrypt hashing, rate limiting
+
+## 📞 Support
+
+For technical support or questions:
+- Create an issue in the repository
+- Contact the development team
+- Check the FAQ section in each page
+
+---
+
+*Last updated: June 2025 | Version 2.1*
